@@ -1,3 +1,15 @@
+# Python cache
 pycache/
-*.pyc
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
 .env
+*.pem
+
+# Temporary files
+*.tmp
+.DS_Store
