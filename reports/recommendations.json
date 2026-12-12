@@ -1,0 +1,21 @@
+{
+    "generated_at": "2026-12-11T04:23:18.741534+00:00",
+    "project": "AWS Intelligent Cost Optimizer",
+    "region": "ap-south-2",
+    "total_recommendations": 2,
+    "recommendations": [
+        {
+            "resource": "EBS",
+            "priority": "INFO",
+            "finding": "No unattached EBS volumes detected.",
+            "action": "No action required based on this scan."
+        },
+        {
+            "resource": "EC2",
+            "priority": "INFO",
+            "finding": "No running EC2 instances detected.",
+            "action": "No running-instance optimization needed in this scan."
+        }
+    ],
+    "automation_policy": "No resource is stopped or deleted automatically."
+}

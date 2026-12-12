@@ -1,0 +1,20 @@
+{
+    "generated_at": "2026-12-11T04:14:59.391281+00:00",
+    "project": "AWS Intelligent Cost Optimizer",
+    "region": "ap-south-2",
+    "resource_summary": {
+        "unattached_ebs_volumes": 0,
+        "running_ec2_instances": 0,
+        "instances_with_cpu_data": 0,
+        "potentially_idle_instances": 0,
+        "instances_with_insufficient_data": 0
+    },
+    "recommendations": [
+        "No unattached EBS volumes detected in the scan.",
+        "No running EC2 instances detected."
+    ],
+    "cost_estimation": {
+        "status": "Not calculated",
+        "reason": "Actual resource pricing and usage data are required."
+    }
+}

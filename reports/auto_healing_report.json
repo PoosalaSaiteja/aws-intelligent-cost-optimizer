@@ -1,0 +1,16 @@
+{
+    "generated_at": "2026-12-11T04:27:27.576595+00:00",
+    "project": "AWS Intelligent Cost Optimizer",
+    "region": "ap-south-2",
+    "health_checks": 1,
+    "events": [
+        {
+            "component": "EC2",
+            "status": "HEALTHY",
+            "issue": "No running instances found in the scan.",
+            "recommended_action": "No recovery action required."
+        }
+    ],
+    "automation_mode": "Detection and recommendation only",
+    "automatic_recovery": false
+}
